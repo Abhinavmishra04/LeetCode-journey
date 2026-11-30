@@ -12,7 +12,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 1 | [2235. Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Java | [Solution and notes](solutions/02235-add-two-integers.md) |
 | 2 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | C++ | [Solution and notes](solutions/00412-fizz-buzz.md) |
 | 3 | [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Java | [Solution and notes](solutions/01281-subtract-product-and-sum.md) |
-| 4 | [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | C++ | [Solution and notes](solutions/00191-number-of-1-bits.md) |
+| 4 | [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Java | [Solution and notes](solutions/00191-number-of-1-bits.md) |
 
 Java will be used for new solutions going forward.
 
