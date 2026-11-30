@@ -1,57 +1,54 @@
 # 412. Fizz Buzz
 
-[LeetCode problem](https://leetcode.com/problems/fizz-buzz/) · Easy · C++
+[LeetCode problem](https://leetcode.com/problems/fizz-buzz/) · Easy · Java
 
-## What the problem asks
+## Problem
 
-For every number from 1 through `n`, add one string to the answer:
+For every number from `1` through `n`, add one string to the answer:
 
 - Use `"FizzBuzz"` if the number is divisible by both 3 and 5.
 - Use `"Fizz"` if it is divisible by 3.
 - Use `"Buzz"` if it is divisible by 5.
-- Otherwise, write the number as text, such as `"7"`.
+- Otherwise, add the number as text, such as `"7"`.
 
 For `n = 5`, the result is `["1", "2", "Fizz", "4", "Buzz"]`.
 
-## C++ solution
+## Java solution
 
-```cpp
-#include <string>
-#include <vector>
-using namespace std;
+```java
+import java.util.ArrayList;
+import java.util.List;
 
 class Solution {
-public:
-    vector<string> fizzBuzz(int n) {
-        vector<string> answer;
+    public List<String> fizzBuzz(int n) {
+        List<String> answer = new ArrayList<>();
 
-        for (int number = 1; number <= n; ++number) {
+        for (int number = 1; number <= n; number++) {
             if (number % 3 == 0 && number % 5 == 0) {
-                answer.push_back("FizzBuzz");
+                answer.add("FizzBuzz");
             } else if (number % 3 == 0) {
-                answer.push_back("Fizz");
+                answer.add("Fizz");
             } else if (number % 5 == 0) {
-                answer.push_back("Buzz");
+                answer.add("Buzz");
             } else {
-                answer.push_back(to_string(number));
+                answer.add(String.valueOf(number));
             }
         }
 
         return answer;
     }
-};
+}
 ```
 
-## Understand the code
+## How it works
 
-- `vector<string> answer` creates a list that will hold the output strings.
-- The `for` loop starts at 1 and continues through `n`, including `n`.
-- `number % 3 == 0` means the remainder after division by 3 is zero, so the number is divisible by 3. We use the same check for 5.
-- `&&` means “and”, so both divisibility checks must be true for `"FizzBuzz"`.
-- We check the combined condition first. For example, 15 is divisible by both 3 and 5.
-- `push_back(...)` adds a string to the end of the answer list.
-- `to_string(number)` converts an ordinary number, such as 7, into the string `"7"`.
-- At the end, `return answer` gives the completed list back to LeetCode.
+- `List<String> answer` stores the output strings, and `new ArrayList<>()` creates the list.
+- The `for` loop checks every number from 1 through `n`.
+- `number % 3 == 0` checks if the number is divisible by 3. A remainder of 0 means it divides evenly. The same idea checks divisibility by 5.
+- `&&` means “and”, so the first condition checks divisibility by both 3 and 5. We check this first so numbers like 15 become `"FizzBuzz"`.
+- `answer.add(...)` adds the selected string to the end of the list.
+- `String.valueOf(number)` converts an ordinary number, such as 7, into the string `"7"`.
+- `return answer` gives the completed list back to LeetCode.
 
 ## Small walkthrough
 
@@ -64,8 +61,6 @@ For `n = 5`:
 | 3 | Divisible by 3 | `"Fizz"` |
 | 4 | Neither | `"4"` |
 | 5 | Divisible by 5 | `"Buzz"` |
-
-For 15 or 30, both divisible-by-3 and divisible-by-5 checks are true, so the first branch adds `"FizzBuzz"`.
 
 ## Complexity
 
