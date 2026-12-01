@@ -13,6 +13,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 2 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Java | [Solution and notes](solutions/00412-fizz-buzz.md) |
 | 3 | [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Java | [Solution and notes](solutions/01281-subtract-product-and-sum.md) |
 | 4 | [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Java | [Solution and notes](solutions/00191-number-of-1-bits.md) |
+| 5 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Java | [Solution and notes](solutions/00009-palindrome-number.md) |
 
 Java will be used for new solutions going forward.
 
