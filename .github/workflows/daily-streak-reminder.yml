@@ -1,0 +1,92 @@
+name: Daily DSA streak reminder
+
+on:
+  schedule:
+    # 19:30 India Standard Time
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "solutions/**"
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  record-progress:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Record today's solved problems
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.sha }}
+        run: |
+          today=$(TZ=Asia/Kolkata date +%F)
+          progress_file="progress/$today.md"
+          mkdir -p progress
+          if [ ! -f "$progress_file" ]; then
+            printf '# DSA practice — %s\n\nProblems added to the solutions folder today:\n' "$today" > "$progress_file"
+          fi
+
+          git diff --name-only "$PUSH_BEFORE" "$PUSH_AFTER" -- solutions/ | while IFS= read -r solution; do
+            [ -n "$solution" ] || continue
+            entry="- [${solution##*/}](../$solution)"
+            if ! grep -Fqx -- "$entry" "$progress_file"; then
+              printf '%s\n' "$entry" >> "$progress_file"
+            fi
+          done
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$progress_file"
+          if ! git diff --cached --quiet; then
+            git commit -m "docs: record DSA practice for $today"
+            git push
+          fi
+
+  check-practice:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out solutions
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check today's DSA activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          today=$(TZ=Asia/Kolkata date +%F)
+          last_commit=$(git log -1 --format=%cI -- solutions/ || true)
+          last_practice_day=""
+          if [ -n "$last_commit" ]; then
+            last_practice_day=$(TZ=Asia/Kolkata date -d "$last_commit" +%F)
+          fi
+
+          issue_data=$(gh issue list --state all --search 'in:title "Daily DSA streak reminder"' --json number,title,state --jq '.[] | select(.title == "Daily DSA streak reminder") | "\\(.number):\\(.state)"' | head -n 1)
+          issue_number=${issue_data%%:*}
+          issue_state=${issue_data#*:}
+
+          if [ "$last_practice_day" = "$today" ]; then
+            if [ -n "$issue_number" ] && [ "$issue_state" = "OPEN" ]; then
+              gh issue close "$issue_number" --comment "A solution commit was recorded today. Nice work; closing this reminder."
+            fi
+            echo "A solution was committed today ($today)."
+          else
+            if [ -z "$issue_number" ]; then
+              gh issue create \\
+                --title "Daily DSA streak reminder" \\
+                --body "No solution has been committed to the solutions/ folder today ($today, India time). Take a short practice session, then add your solution and notes here: https://github.com/$GH_REPO/tree/main/solutions. This reminder tracks real practice and never creates commits for you."
+            elif [ "$issue_state" = "CLOSED" ]; then
+              gh issue reopen "$issue_number" --comment "No solution commit has been recorded for today ($today, India time). Try one problem and add the solution to the solutions/ folder."
+            fi
+            echo "No solution commit recorded yet today ($today)."
+          fi
