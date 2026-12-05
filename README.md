@@ -16,6 +16,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 5 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Java | [Solution and notes](solutions/00009-palindrome-number.md) |
 | 6 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Java | [Solution and notes](solutions/01480-running-sum-of-1d-array.md) |
 | 7 | [1672. Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Java | [Solution and notes](solutions/01672-richest-customer-wealth.md) |
+| 8 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Java | [Solution and notes](solutions/01470-shuffle-the-array.md) |
 
 Java will be used for new solutions going forward.
 
