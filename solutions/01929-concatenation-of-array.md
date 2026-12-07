@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an integer array `nums`, create and return a new array `ans` containing `nums` twice in a row.
+Given an integer array `nums`, create and return a new array `ans` containing `nums` twice in a row
 
 Example: `nums = [1, 2, 1]` produces `ans = [1, 2, 1, 1, 2, 1]`.
 
