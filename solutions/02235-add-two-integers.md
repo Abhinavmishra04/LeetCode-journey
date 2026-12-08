@@ -14,7 +14,7 @@ class Solution {
         return num1 + num2;
     }
 }
-```
+``
 
 ## Explanation
 
