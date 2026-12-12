@@ -23,6 +23,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 12 | [1342. Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Java | [Solution and notes](solutions/01342-number-of-steps-to-reduce-a-number-to-zero.md) |
 | 13 | [1603. Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Java | [Solution and notes](solutions/01603-design-parking-system.md) |
 | 14 | [1656. Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) | Easy | Java | [Solution and notes](solutions/01656-design-an-ordered-stream.md) |
+| 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
 
 Java will be used for new solutions going forward.
 
