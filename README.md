@@ -24,6 +24,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 13 | [1603. Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Java | [Solution and notes](solutions/01603-design-parking-system.md) |
 | 14 | [1656. Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) | Easy | Java | [Solution and notes](solutions/01656-design-an-ordered-stream.md) |
 | 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
+| 16 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Java | [Solution and notes](solutions/01512-number-of-good-pairs.md) |
 
 Java will be used for new solutions going forward.
 
