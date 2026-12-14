@@ -25,6 +25,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 14 | [1656. Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) | Easy | Java | [Solution and notes](solutions/01656-design-an-ordered-stream.md) |
 | 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
 | 16 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Java | [Solution and notes](solutions/01512-number-of-good-pairs.md) |
+| 17 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Java | [Solution and notes](solutions/01920-build-array-from-permutation.md) |
 
 Java will be used for new solutions going forward.
 
