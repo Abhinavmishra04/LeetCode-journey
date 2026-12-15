@@ -26,6 +26,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
 | 16 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Java | [Solution and notes](solutions/01512-number-of-good-pairs.md) |
 | 17 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Java | [Solution and notes](solutions/01920-build-array-from-permutation.md) |
+| 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Java | [Solution and notes](solutions/02011-final-value-after-operations.md) |
 
 Java will be used for new solutions going forward.
 
