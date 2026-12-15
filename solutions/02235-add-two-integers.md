@@ -1,6 +1,6 @@
 # 2235. Add Two Integers
 
-[LeetCode problem](https://leetcode.com/problems/add-two-integers/) · Easy · Java
+[LeetCode problem](https://leetcode.com/problems/add-two-integers/) · Easy · Jav
 
 ## Problem
 
