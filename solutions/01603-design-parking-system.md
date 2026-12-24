@@ -7,7 +7,6 @@
 Build a parking system with big, medium, and small parking spaces. The constructor receives the starting number of each space. For every `addCar(carType)` call, use one space of the matching type and return `true` if a space is available; otherwise return `false`.
 
 Car types are `1` for big, `2` for medium, and `3` for small.
-
 ## Java solution
 
 ```java
