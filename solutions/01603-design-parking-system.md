@@ -9,7 +9,7 @@ Build a parking system with big, medium, and small parking spaces. The construct
 Car types are `1` for big, `2` for medium, and `3` for small.
 ## Java solution
 
-``java
+`'`java
 class ParkingSystem {
     private int big;
     private int medium;
