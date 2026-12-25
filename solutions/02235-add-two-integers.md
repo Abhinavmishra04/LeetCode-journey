@@ -7,7 +7,7 @@
 Given two integers `num1` and `num2`, return their sum. For example, `12 + 5 = 17`, and `-10 + 4 = -6`.
 
 ## Java solution
-
+ 
 ```java
 class Solution {
     public int sum(int num1, int num2) {
