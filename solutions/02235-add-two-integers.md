@@ -2,7 +2,7 @@
 
 [LeetCode problem](https://leetcode.com/problems/add-two-integers/) · Easy · Java
 
-## Problem
+##. Problem
 
 Given two integers `num1` and `num2`, return their sum. For example, `12 + 5 = 17`, and `-10 + 4 = -6`.
 
