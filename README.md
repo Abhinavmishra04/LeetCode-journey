@@ -28,6 +28,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 17 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Java | [Solution and notes](solutions/01920-build-array-from-permutation.md) |
 | 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Java | [Solution and notes](solutions/02011-final-value-after-operations.md) |
 | 19 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Java | [Solution and notes](solutions/00268-missing-number.md) |
+| 20 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Java | [Solution and notes](solutions/00485-max-consecutive-ones.md) |
 
 Java will be used for new solutions going forward.
 
