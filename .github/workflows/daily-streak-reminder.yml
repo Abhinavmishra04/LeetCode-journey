@@ -11,6 +11,7 @@ on:
       - "solutions/**"
       - "scripts/update_problem_list.py"
       - ".github/workflows/daily-streak-reminder.yml"
+      - ".gitattributes"
 
 permissions:
   contents: write
