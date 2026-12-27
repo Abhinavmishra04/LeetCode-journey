@@ -29,8 +29,8 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-after-operations/) | Easy | Java | Completed | [Solution and notes](solutions/02011-final-value-after-operations.md) |
 | 19 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Java | Completed | [Solution and notes](solutions/00268-missing-number.md) |
 | 20 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Java | Completed | [Solution and notes](solutions/00485-max-consecutive-ones.md) |
-| 21 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | Solution recorded | [Solution and notes](solutions/00001-two-sum.md) |
-| 22 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Java | Optimized solution recorded; LeetCode resubmission pending | [Solution and notes](solutions/00015-3sum.md) |
-| 23 | [3568. Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | Medium | C++ | Solution recorded | [Solution and notes](solutions/03568-minimum-moves-to-clean-the-classroom.md) |
+| 21 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | Accepted on LeetCode | [Solution and notes](solutions/00001-two-sum.md) |
+| 22 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Java | Accepted on LeetCode | [Solution and notes](solutions/00015-3sum.md) |
+| 23 | [3568. Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | Medium | C++ | Accepted on LeetCode | [Solution and notes](solutions/03568-minimum-moves-to-clean-the-classroom.md) |
 
 Java is the language for new solutions going forward.
