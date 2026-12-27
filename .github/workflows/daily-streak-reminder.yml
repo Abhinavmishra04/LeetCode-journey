@@ -9,6 +9,8 @@ on:
     branches: [main]
     paths:
       - "solutions/**"
+      - "scripts/update_problem_list.py"
+      - ".github/workflows/daily-streak-reminder.yml"
 
 permissions:
   contents: write
