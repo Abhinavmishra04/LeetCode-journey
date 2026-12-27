@@ -52,7 +52,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 41 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | Completed | [Solution and notes](solutions/00023-merge-k-sorted-lists.md) |
 | 42 | [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | C++ | Completed | [Solution and notes](solutions/00024-swap-nodes-in-pairs.md) |
 | 43 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | Completed | [Solution and notes](solutions/00025-reverse-nodes-in-k-group.md) |
-| 44 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | C++ | Completed | [Solution and notes](solutions/00026-remove-duplicates-from-sorted-array.md) |
+| 44 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Java | Completed | [Solution and notes](solutions/00026-remove-duplicates-from-sorted-array.md) |
 | 45 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | C++ | Completed | [Solution and notes](solutions/00027-remove-element.md) |
 | 46 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | C++ | Completed | [Solution and notes](solutions/00028-find-the-index-of-the-first-occurrence-in-a-string.md) |
 | 47 | [29. Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | C++ | Completed | [Solution and notes](solutions/00029-divide-two-integers.md) |
