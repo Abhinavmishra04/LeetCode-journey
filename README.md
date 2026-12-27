@@ -62,6 +62,5 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 51 | [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | C++ | Completed | [Solution and notes](solutions/00055-jump-game.md) |
 | 52 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Java | Completed | [Solution and notes](solutions/00258-add-digits.md) |
 | 53 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | C++ | Completed | [Solution and notes](solutions/01844-replace-all-digits-with-characters.md) |
-| 54 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Java | Completed | [Solution and notes](solutions/02011-final-value-after-operations.md) |
 
 Java is the language for new solutions going forward.
