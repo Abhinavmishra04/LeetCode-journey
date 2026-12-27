@@ -2,8 +2,6 @@
 
 A record of my problem-solving practice, concepts learned, and solutions.
 
-**LeetCode profile:** 53 problems solved. The list below includes the accepted problems visible in the profile; #2011 remains documented as a solution but is not in the profile’s solved history.
-
 **Current language:** Java  
 **Learning path:** Building from fundamentals toward advanced problem solving.
 
@@ -28,43 +26,42 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | Completed | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
 | 16 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Java | Completed | [Solution and notes](solutions/01512-number-of-good-pairs.md) |
 | 17 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Java | Completed | [Solution and notes](solutions/01920-build-array-from-permutation.md) |
-| 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-after-operations/) | Easy | Java | Solution recorded; not shown in LeetCode solved history | [Solution and notes](solutions/02011-final-value-after-operations.md) |
-| 19 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Java | Completed | [Solution and notes](solutions/00268-missing-number.md) |
-| 20 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Java | Completed | [Solution and notes](solutions/00485-max-consecutive-ones.md) |
-| 21 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | Accepted on LeetCode | [Solution and notes](solutions/00001-two-sum.md) |
-| 22 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Java | Accepted on LeetCode | [Solution and notes](solutions/00015-3sum.md) |
-| 23 | [3568. Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | Medium | C++ | Accepted on LeetCode | [Solution and notes](solutions/03568-minimum-moves-to-clean-the-classroom.md) |
+| 18 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Java | Completed | [Solution and notes](solutions/00268-missing-number.md) |
+| 19 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Java | Completed | [Solution and notes](solutions/00485-max-consecutive-ones.md) |
+| 20 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | Accepted on LeetCode | [Solution and notes](solutions/00001-two-sum.md) |
+| 21 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Java | Accepted on LeetCode | [Solution and notes](solutions/00015-3sum.md) |
+| 22 | [3568. Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | Medium | C++ | Accepted on LeetCode | [Solution and notes](solutions/03568-minimum-moves-to-clean-the-classroom.md) |
 
-| 24 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | C++ | Accepted on LeetCode | — |
-| 25 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | C++ | Accepted on LeetCode | — |
-| 26 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | C++ | Accepted on LeetCode | — |
-| 27 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | C++ | Accepted on LeetCode | — |
-| 28 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | C++ | Accepted on LeetCode | — |
-| 29 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | C++ | Accepted on LeetCode | — |
-| 30 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | C++ | Accepted on LeetCode | — |
-| 31 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | C++ | Accepted on LeetCode | — |
-| 32 | [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | C++ | Accepted on LeetCode | — |
-| 33 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | C++ | Accepted on LeetCode | — |
-| 34 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | C++ | Accepted on LeetCode | — |
-| 35 | [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | C++ | Accepted on LeetCode | — |
-| 36 | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | C++ | Accepted on LeetCode | — |
-| 37 | [18. 4Sum](https://leetcode.com/problems/4sum/) | Medium | C++ | Accepted on LeetCode | — |
-| 38 | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | C++ | Accepted on LeetCode | — |
-| 39 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | C++ | Accepted on LeetCode | — |
-| 40 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | C++ | Accepted on LeetCode | — |
-| 41 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | C++ | Accepted on LeetCode | — |
-| 42 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | Accepted on LeetCode | — |
-| 43 | [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | C++ | Accepted on LeetCode | — |
-| 44 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | Accepted on LeetCode | — |
-| 45 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | C++ | Accepted on LeetCode | — |
-| 46 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | C++ | Accepted on LeetCode | — |
-| 47 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | C++ | Accepted on LeetCode | — |
-| 48 | [29. Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | C++ | Accepted on LeetCode | — |
-| 49 | [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | C++ | Accepted on LeetCode | — |
-| 50 | [31. Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | C++ | Accepted on LeetCode | — |
-| 51 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | C++ | Accepted on LeetCode | — |
-| 52 | [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | C++ | Accepted on LeetCode | — |
-| 53 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | C++ | Accepted on LeetCode | — |
-| 54 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | C++ | Accepted on LeetCode | — |
+| 23 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | C++ | Accepted on LeetCode | — |
+| 24 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | C++ | Accepted on LeetCode | — |
+| 25 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | C++ | Accepted on LeetCode | — |
+| 26 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | C++ | Accepted on LeetCode | — |
+| 27 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | C++ | Accepted on LeetCode | — |
+| 28 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | C++ | Accepted on LeetCode | — |
+| 29 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | C++ | Accepted on LeetCode | — |
+| 30 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | C++ | Accepted on LeetCode | — |
+| 31 | [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | C++ | Accepted on LeetCode | — |
+| 32 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | C++ | Accepted on LeetCode | — |
+| 33 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | C++ | Accepted on LeetCode | — |
+| 34 | [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | C++ | Accepted on LeetCode | — |
+| 35 | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | C++ | Accepted on LeetCode | — |
+| 36 | [18. 4Sum](https://leetcode.com/problems/4sum/) | Medium | C++ | Accepted on LeetCode | — |
+| 37 | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | C++ | Accepted on LeetCode | — |
+| 38 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | C++ | Accepted on LeetCode | — |
+| 39 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | C++ | Accepted on LeetCode | — |
+| 40 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | C++ | Accepted on LeetCode | — |
+| 41 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | Accepted on LeetCode | — |
+| 42 | [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | C++ | Accepted on LeetCode | — |
+| 43 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | Accepted on LeetCode | — |
+| 44 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | C++ | Accepted on LeetCode | — |
+| 45 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | C++ | Accepted on LeetCode | — |
+| 46 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | C++ | Accepted on LeetCode | — |
+| 47 | [29. Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | C++ | Accepted on LeetCode | — |
+| 48 | [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | C++ | Accepted on LeetCode | — |
+| 49 | [31. Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | C++ | Accepted on LeetCode | — |
+| 50 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | C++ | Accepted on LeetCode | — |
+| 51 | [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | C++ | Accepted on LeetCode | — |
+| 52 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | C++ | Accepted on LeetCode | — |
+| 53 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | C++ | Accepted on LeetCode | — |
 
 Java is the language for new solutions going forward.
