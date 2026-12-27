@@ -37,7 +37,7 @@ def write_source_mirror(path: Path, title: str, language: str) -> None:
     if fence is None:
         raise ValueError(f"Unsupported solution language {language} in {path.relative_to(ROOT)}")
     content = path.read_text(encoding="utf-8")
-    block_pattern = re.compile(r"```" + fence + r"[ \\t]*\\n([\\s\\S]*?)\\n```", re.MULTILINE)
+    block_pattern = re.compile(r"```" + fence + r"[ \t]*\n([\s\S]*?)\n```", re.MULTILINE)
     blocks = block_pattern.findall(content)
     if not blocks:
         raise ValueError(f"No fenced {fence} solution found in {path.relative_to(ROOT)}")
@@ -47,7 +47,7 @@ def write_source_mirror(path: Path, title: str, language: str) -> None:
     if language == "Java":
         source = f"// LeetCode solution: {title}\\n\\n{code}\\n"
     else:
-        source = f"// LeetCode solution: {title}\\n#include <bits/stdc++.h>\\nusing namespace std;\\n\\n{code}\\n"
+        source = f"// LeetCode solution: {title}\n#include <bits/stdc++.h>\nusing namespace std;\n\n{code}\n"
     directory.mkdir(parents=True, exist_ok=True)
     if not source_path.exists() or source_path.read_text(encoding="utf-8") != source:
         source_path.write_text(source, encoding="utf-8")
