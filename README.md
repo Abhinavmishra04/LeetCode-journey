@@ -65,4 +65,6 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 54 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Java | Completed | [Solution and notes](solutions/00724-find-pivot-index.md) |
 | 55 | [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Java | Completed | [Solution and notes](solutions/00448-find-all-numbers-disappeared-in-an-array.md) |
 
+| 56 | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Java | Completed | [Solution and notes](solutions/00053-maximum-subarray.md) |
+
 Java is the language for new solutions going forward.
