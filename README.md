@@ -62,9 +62,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 51 | [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | C++ | Completed | [Solution and notes](solutions/00055-jump-game.md) |
 | 52 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Java | Completed | [Solution and notes](solutions/00258-add-digits.md) |
 | 53 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | C++ | Completed | [Solution and notes](solutions/01844-replace-all-digits-with-characters.md) |
-
 | 54 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Java | In progress | [Solution and notes](solutions/00724-find-pivot-index.md) |
-
 | 55 | [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Java | Completed | [Solution and notes](solutions/00448-find-all-numbers-disappeared-in-an-array.md) |
 
 Java is the language for new solutions going forward.
