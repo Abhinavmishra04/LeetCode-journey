@@ -1,126 +1,86 @@
 # 1. Two Sum
 
-[LeetCode problem](https://leetcode.com/problems/two-sum/) · Easy · C++
+[LeetCode problem](https://leetcode.com/problems/two-sum/) · Easy · Java
 
 ## What the question asks
 
-You receive an integer array `nums` and an integer `target`. Find two different array positions whose values add up to `target`. Return the positions (indices), not the values.
+Given an integer array `nums` and an integer `target`, find two different indices whose values add up to `target`. Return the indices, not the values. The problem guarantees one answer.
 
-Example: in `[3, 2, 4]`, the values `2` and `4` are at indices `1` and `2`. They add to `6`, so for target `6` we return `[1, 2]`.
-
-Array indices start at zero. You cannot use the same index twice. The problem guarantees one answer.
+For example, in `[2, 7, 11, 15]` with target `9`, the values at indices `0` and `1` add to `9`, so return `[0, 1]`.
 
 ## Approach 1: Check every pair
 
-This is the simplest idea: pick one number, then check each number after it. If their sum equals the target, return their indices.
+Choose one index `i`, then check every later index `j`. Return as soon as the pair adds to the target.
 
-```cpp
-#include <vector>
-using namespace std;
-
+```java
 class Solution {
-public:
-    vector<int> twoSum(vector<int>& nums, int target) {
-        for (int i = 0; i < nums.size(); ++i) {
-            for (int j = i + 1; j < nums.size(); ++j) {
+    public int[] twoSum(int[] nums, int target) {
+        int n = nums.length;
+
+        for (int i = 0; i < n - 1; i++) {
+            for (int j = i + 1; j < n; j++) {
                 if (nums[i] + nums[j] == target) {
-                    return {i, j};
+                    return new int[] {i, j};
                 }
             }
         }
 
-        return {}; // The problem guarantees that an answer exists.
+        return new int[] {}; // The problem guarantees that an answer exists.
     }
-};
+}
 ```
 
 ### How the loops work
 
 - The outer loop chooses the first index, `i`.
-- The inner loop checks later indices, `j`.
-- Starting `j` at `i + 1` prevents using the same array element twice and avoids checking the same pair again in reverse.
-- When the two values add to the target, `{i, j}` is the answer.
+- The inner loop chooses a later index, `j`, and checks `nums[i]` with `nums[j]`.
+- Each `for` loop has the form `for (start; condition; update)`. The start runs once, the condition is checked before each turn, and the update runs after each turn.
+- In `for (int j = i + 1; j < n; j++)`, `j) starts immediately after `i`, continues while it is a valid index, and increases by one each turn.
+- Starting `j` at `i + 1` prevents using the same array element twice and avoids checking a pair again in reverse.
+- `new int[] {i, j}` returns the two indices. The fallback empty array keeps Java's return paths complete; the problem guarantees a matching pair.
 
-For `nums = [3, 2, 4]` and `target = 6`, the pairs are:
+For `nums = [2, 7, 11, 15]` and `target = 9`, the first pair checked is indices `(0, 1)`. Since `2 + 7 = 9`, the method returns `[0, 1]`.
 
-| Indices | Values | Sum |
-|---|---|---:|
-| `(0, 1)` | `3 + 2` | 5 |
-| `(0, 2)` | `3 + 4` | 7 |
-| `(1, 2)` | `2 + 4` | 6 |
+## Approach 2: Use a hash map
 
-The last pair works, so return `[1, 2]`.
+For each value, calculate the missing partner with `target - nums[i]`. A `HashMap` remembers values already seen and their indices, so the partner can be found quickly.
 
-This approach is useful for learning nested loops. It takes `O(n²)` time in the worst case, so we can improve it.
-
-## Approach 2: Use a hash map for a faster search
-
-For each value `x`, the partner we need is `target - x`. For example, if the target is `6` and `x` is `2`, we need `4`.
-
-An `unordered_map` can remember values we have already passed and the indices where we found them. At each position:
-
-1. Calculate the needed partner.
-2. Look for that partner among the values already seen.
-3. If found, return the saved index and the current index.
-4. Otherwise, save the current value and index for later.
-
-We look in the map before saving the current value. This ensures we do not pair an element with itself.
-
-```cpp
-#include <vector>
-#include <unordered_map>
-using namespace std;
+```java
+import java.util.HashMap;
+import java.util.Map;
 
 class Solution {
-public:
-    vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int, int> indexOf;
+    public int[] twoSum(int[] nums, int target) {
+        Map<Integer, Integer> indexOf = new HashMap<>();
 
-        for (int i = 0; i < nums.size(); ++i) {
+        for (int i = 0; i < nums.length; i++) {
             int needed = target - nums[i];
 
-            if (indexOf.count(needed) > 0) {
-                return {indexOf[needed], i};
+            if (indexOf.containsKey(needed)) {
+                return new int[] {indexOf.get(needed), i};
             }
 
-            indexOf[nums[i]] = i;
+            indexOf.put(nums[i], i);
         }
 
-        return {}; // The problem guarantees that an answer exists.
+        return new int[] {}; // The problem guarantees that an answer exists.
     }
-};
+}
 ```
 
-### Dry run of the faster approach
+The map stores each value as a key and its array index as the value. We search before inserting the current number, which prevents pairing an element with itself.
 
-Input: `nums = [3, 2, 4]`, `target = 6`
+## Complexity
 
-| Index `i` | Current value | Needed value (`target - current`) | Values remembered before this step | Action |
-|---:|---:|---:|---|---|
-| 0 | 3 | 3 | none | 3 is not remembered; save `3 -> 0` |
-| 1 | 2 | 4 | `3 -> 0` | 4 is not remembered; save `2 -> 1` |
-| 2 | 4 | 2 | `3 -> 0, 2 -> 1` | 2 is at index 1; return `[1, 2]` |
-
-### What the map stores
-
-For this problem, `unordered_map<int, int>` means:
-
-- The first `int` is an array value.
-- The second `int` is the index where that value appeared.
-
-For example, `indexOf[2] = 1` means “the value 2 was found at index 1.”
-
-## Complexity comparison
-
-Let `n` be the number of values.
+Let `n` be the number of array values.
 
 | Approach | Time | Extra space |
 |---|---:|---:|
 | Check every pair | `O(n²)` | `O(1)` |
 | Hash map | `O(n)` average | `O(n)` |
 
-The hash-map version is faster on average because it avoids scanning the rest of the array for every value.
+The nested-loop approach is useful for learning how to enumerate pairs. The hash-map approach is faster on average.
 
-## Key idea to remember
+## Key idea
 
-When you need a pair that adds to a target, calculate the missing partner with `target - currentValue`. A hash map lets you quickly check whether that partner has already appeared.
+For each value `x`, the other value must be `target - x`. Return the positions of the matching values, not the values themselves.
