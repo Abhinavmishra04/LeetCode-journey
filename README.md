@@ -11,7 +11,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 |---:|---|---|---|---|
 | 1 | [2235. Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Java | [Solution and notes](solutions/02235-add-two-integers.md) |
 | 2 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Java | [Solution and notes](solutions/00412-fizz-buzz.md) |
-| 3 | [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-product-and-sum-of-digits-of-an-integer/) | Easy | Java | [Solution and notes](solutions/01281-subtract-product-and-sum.md) |
+| 3 | [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Java | [Solution and notes](solutions/01281-subtract-product-and-sum.md) |
 | 4 | [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Java | [Solution and notes](solutions/00191-number-of-1-bits.md) |
 | 5 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Java | [Solution and notes](solutions/00009-palindrome-number.md) |
 | 6 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Java | [Solution and notes](solutions/01480-running-sum-of-1d-array.md) |
@@ -26,7 +26,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
 | 16 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Java | [Solution and notes](solutions/01512-number-of-good-pairs.md) |
 | 17 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Java | [Solution and notes](solutions/01920-build-array-from-permutation.md) |
-| 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Java | [Solution and notes](solutions/02011-final-value-after-operations.md) |
+| 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-after-operations/) | Easy | Java | [Solution and notes](solutions/02011-final-value-after-operations.md) |
 | 19 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Java | [Solution and notes](solutions/00268-missing-number.md) |
 | 20 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Java | [Solution and notes](solutions/00485-max-consecutive-ones.md) |
 
@@ -35,4 +35,5 @@ Java will be used for new solutions going forward.
 ## Additional Practice
 
 - [1. Two Sum](solutions/00001-two-sum.md)
+- [15. 3Sum](solutions/00015-3sum.md)
 - [3568. Minimum Moves to Clean the Classroom](solutions/03568-minimum-moves-to-clean-the-classroom.md)
