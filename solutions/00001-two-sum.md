@@ -35,7 +35,7 @@ class Solution {
 - The outer loop chooses the first index, `i`.
 - The inner loop chooses a later index, `j`, and checks `nums[i]` with `nums[j]`.
 - Each `for` loop has the form `for (start; condition; update)`. The start runs once, the condition is checked before each turn, and the update runs after each turn.
-- In `for (int j = i + 1; j < n; j++)`, `j) starts immediately after `i`, continues while it is a valid index, and increases by one each turn.
+- In `for (int j = i + 1; j < n; j++)`, `j` starts immediately after `i`, continues while it is a valid index, and increases by one each turn.
 - Starting `j` at `i + 1` prevents using the same array element twice and avoids checking a pair again in reverse.
 - `new int[] {i, j}` returns the two indices. The fallback empty array keeps Java's return paths complete; the problem guarantees a matching pair.
 
