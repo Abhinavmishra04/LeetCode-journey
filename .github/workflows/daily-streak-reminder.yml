@@ -50,7 +50,7 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$progress_file" README.md
+          git add "$progress_file" README.md solutions/java/ solutions/cpp/
           if ! git diff --cached --quiet; then
             git commit -m "docs: record DSA practice for $today"
             git push
