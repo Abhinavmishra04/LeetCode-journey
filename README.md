@@ -2,6 +2,8 @@
 
 A record of my problem-solving practice, concepts learned, and solutions.
 
+**LeetCode profile:** 53 problems solved. The list below includes the accepted problems visible in the profile; #2011 remains documented as a solution but is not in the profile’s solved history.
+
 **Current language:** Java  
 **Learning path:** Building from fundamentals toward advanced problem solving.
 
@@ -26,7 +28,7 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 15 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Java | Completed | [Solution and notes](solutions/02114-maximum-number-of-words-found-in-sentences.md) |
 | 16 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Java | Completed | [Solution and notes](solutions/01512-number-of-good-pairs.md) |
 | 17 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Java | Completed | [Solution and notes](solutions/01920-build-array-from-permutation.md) |
-| 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-after-operations/) | Easy | Java | Completed | [Solution and notes](solutions/02011-final-value-after-operations.md) |
+| 18 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-after-operations/) | Easy | Java | Solution recorded; not shown in LeetCode solved history | [Solution and notes](solutions/02011-final-value-after-operations.md) |
 | 19 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Java | Completed | [Solution and notes](solutions/00268-missing-number.md) |
 | 20 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Java | Completed | [Solution and notes](solutions/00485-max-consecutive-ones.md) |
 | 21 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | Accepted on LeetCode | [Solution and notes](solutions/00001-two-sum.md) |
