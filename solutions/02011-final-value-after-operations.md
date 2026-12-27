@@ -2,6 +2,8 @@
 
 [LeetCode problem](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) · Easy · Java
 
+**LeetCode status:** Not verified
+
 ## Problem
 
 Start with `X = 0`. Each string in `operations` is one of `"++X"`, `"X++"`, `"--X"`, or `"X--"`. The first two increase `X` by one; the last two decrease it by one. Return the value of `X` after all operations.
