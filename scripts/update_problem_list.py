@@ -29,7 +29,7 @@ def read_note(path: Path) -> tuple[str, str, str, str]:
 
 def is_unverified(path: Path) -> bool:
     content = path.read_text(encoding="utf-8")
-    return bool(re.search(r"(?im)^\\*\\*LeetCode status:\\*\\*\\s*(?:Not verified|Not accepted|Pending)\\s*$", content))
+    return bool(re.search(r"(?im)^\*\*LeetCode status:\*\*\s*(?:Not verified|Not accepted|Pending)\s*$", content))
 
 
 def sort_key(relative_path: str) -> tuple[int, str]:
