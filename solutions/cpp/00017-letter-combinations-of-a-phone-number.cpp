@@ -1,5 +1,4 @@
-// LeetCode solution: letter-combinations-of-a-phone-number
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 17. Letter Combinations of a Phone Number
 #include <bits/stdc++.h>
 using namespace std;
 

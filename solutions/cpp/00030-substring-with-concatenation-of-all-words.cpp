@@ -1,5 +1,4 @@
-// LeetCode solution: substring-with-concatenation-of-all-words
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 30. Substring with Concatenation of All Words
 #include <bits/stdc++.h>
 using namespace std;
 

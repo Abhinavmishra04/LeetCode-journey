@@ -1,5 +1,4 @@
-// LeetCode solution: replace-all-digits-with-characters
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 1844. Replace All Digits with Characters
 #include <bits/stdc++.h>
 using namespace std;
 

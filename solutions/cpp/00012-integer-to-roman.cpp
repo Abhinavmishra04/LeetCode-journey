@@ -1,5 +1,4 @@
-// LeetCode solution: integer-to-roman
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 12. Integer to Roman
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,5 +1,4 @@
-// LeetCode solution: swap-nodes-in-pairs
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 24. Swap Nodes in Pairs
 #include <bits/stdc++.h>
 using namespace std;
 

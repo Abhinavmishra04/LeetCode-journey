@@ -1,5 +1,4 @@
-// LeetCode solution: longest-palindromic-substring
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 5. Longest Palindromic Substring
 #include <bits/stdc++.h>
 using namespace std;
 

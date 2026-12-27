@@ -1,5 +1,4 @@
-// LeetCode solution: reverse-integer
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 7. Reverse Integer
 #include <bits/stdc++.h>
 using namespace std;
 

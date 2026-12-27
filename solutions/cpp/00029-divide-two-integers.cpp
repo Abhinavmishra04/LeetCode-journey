@@ -1,5 +1,4 @@
-// LeetCode solution: divide-two-integers
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 29. Divide Two Integers
 #include <bits/stdc++.h>
 using namespace std;
 

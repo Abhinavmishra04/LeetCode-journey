@@ -1,5 +1,4 @@
-// LeetCode solution: longest-valid-parentheses
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 32. Longest Valid Parentheses
 #include <bits/stdc++.h>
 using namespace std;
 

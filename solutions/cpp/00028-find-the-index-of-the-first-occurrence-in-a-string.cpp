@@ -1,5 +1,4 @@
-// LeetCode solution: find-the-index-of-the-first-occurrence-in-a-string
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 28. Find the Index of the First Occurrence in a String
 #include <bits/stdc++.h>
 using namespace std;
 

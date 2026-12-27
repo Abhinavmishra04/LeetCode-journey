@@ -1,5 +1,4 @@
-// LeetCode solution: merge-two-sorted-lists
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 21. Merge Two Sorted Lists
 #include <bits/stdc++.h>
 using namespace std;
 

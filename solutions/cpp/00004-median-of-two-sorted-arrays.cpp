@@ -1,5 +1,4 @@
-// LeetCode solution: median-of-two-sorted-arrays
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 4. Median of Two Sorted Arrays
 #include <bits/stdc++.h>
 using namespace std;
 

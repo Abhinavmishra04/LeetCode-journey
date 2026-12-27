@@ -1,5 +1,4 @@
-// LeetCode solution: longest-common-prefix
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 14. Longest Common Prefix
 #include <bits/stdc++.h>
 using namespace std;
 

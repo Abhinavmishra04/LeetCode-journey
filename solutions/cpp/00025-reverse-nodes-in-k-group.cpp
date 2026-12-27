@@ -1,5 +1,4 @@
-// LeetCode solution: reverse-nodes-in-k-group
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 25. Reverse Nodes in k-Group
 #include <bits/stdc++.h>
 using namespace std;
 

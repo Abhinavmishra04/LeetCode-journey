@@ -1,5 +1,4 @@
-// LeetCode solution: longest-substring-without-repeating-characters
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 3. Longest Substring Without Repeating Characters
 #include <bits/stdc++.h>
 using namespace std;
 

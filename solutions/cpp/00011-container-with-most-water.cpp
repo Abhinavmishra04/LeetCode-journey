@@ -1,5 +1,4 @@
-// LeetCode solution: container-with-most-water
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 11. Container With Most Water
 #include <bits/stdc++.h>
 using namespace std;
 

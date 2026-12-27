@@ -1,5 +1,4 @@
-// LeetCode solution: remove-duplicates-from-sorted-array
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 26. Remove Duplicates from Sorted Array
 #include <bits/stdc++.h>
 using namespace std;
 

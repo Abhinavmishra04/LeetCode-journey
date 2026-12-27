@@ -1,5 +1,4 @@
-// LeetCode solution: remove-element
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 27. Remove Element
 #include <bits/stdc++.h>
 using namespace std;
 

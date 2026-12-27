@@ -1,5 +1,4 @@
-// LeetCode solution: jump-game
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 55. Jump Game
 #include <bits/stdc++.h>
 using namespace std;
 

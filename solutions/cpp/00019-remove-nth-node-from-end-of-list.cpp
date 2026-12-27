@@ -1,5 +1,4 @@
-// LeetCode solution: remove-nth-node-from-end-of-list
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 19. Remove Nth Node From End of List
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,5 +1,4 @@
-// LeetCode solution: valid-parentheses
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 20. Valid Parentheses
 #include <bits/stdc++.h>
 using namespace std;
 

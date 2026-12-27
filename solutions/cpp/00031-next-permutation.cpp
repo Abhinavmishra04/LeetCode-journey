@@ -1,5 +1,4 @@
-// LeetCode solution: next-permutation
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 31. Next Permutation
 #include <bits/stdc++.h>
 using namespace std;
 

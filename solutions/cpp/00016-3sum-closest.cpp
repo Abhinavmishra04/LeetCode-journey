@@ -1,5 +1,4 @@
-// LeetCode solution: 3sum-closest
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 16. 3Sum Closest
 #include <bits/stdc++.h>
 using namespace std;
 

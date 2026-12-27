@@ -1,5 +1,4 @@
-// LeetCode solution: 4sum
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 18. 4Sum
 #include <bits/stdc++.h>
 using namespace std;
 

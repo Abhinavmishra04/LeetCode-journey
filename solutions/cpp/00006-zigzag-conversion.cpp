@@ -1,5 +1,4 @@
-// LeetCode solution: zigzag-conversion
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 6. Zigzag Conversion
 #include <bits/stdc++.h>
 using namespace std;
 

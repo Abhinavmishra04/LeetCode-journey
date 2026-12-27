@@ -1,5 +1,4 @@
-// LeetCode solution: generate-parentheses
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 22. Generate Parentheses
 #include <bits/stdc++.h>
 using namespace std;
 

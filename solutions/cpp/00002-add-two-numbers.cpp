@@ -1,5 +1,4 @@
-// LeetCode solution: add-two-numbers
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 2. Add Two Numbers
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,5 +1,4 @@
-// LeetCode solution: regular-expression-matching
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 10. Regular Expression Matching
 #include <bits/stdc++.h>
 using namespace std;
 

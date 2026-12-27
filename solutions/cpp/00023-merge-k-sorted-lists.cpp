@@ -1,5 +1,4 @@
-// LeetCode solution: merge-k-sorted-lists
-// This uses the LeetCode-provided node types where applicable.
+// LeetCode solution: 23. Merge k Sorted Lists
 #include <bits/stdc++.h>
 using namespace std;
 
