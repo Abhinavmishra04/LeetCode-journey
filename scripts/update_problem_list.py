@@ -27,6 +27,11 @@ def read_note(path: Path) -> tuple[str, str, str, str]:
     return title, url, difficulty, language.strip()
 
 
+def is_unverified(path: Path) -> bool:
+    content = path.read_text(encoding="utf-8")
+    return bool(re.search(r"(?im)^\\*\\*LeetCode status:\\*\\*\\s*(?:Not verified|Not accepted|Pending)\\s*$", content))
+
+
 def sort_key(relative_path: str) -> tuple[int, str]:
     match = re.match(r"solutions/(\d+)-", relative_path)
     return (int(match.group(1)) if match else 10**9, relative_path.lower())
@@ -62,7 +67,11 @@ def main() -> None:
     if unknown:
         raise ValueError("README links missing solution notes: " + ", ".join(unknown))
 
-    additions = sorted(set(available) - set(ordered_paths), key=sort_key)
+    ordered_paths = [relative for relative in ordered_paths if not is_unverified(available[relative])]
+    additions = sorted(
+        (relative for relative in set(available) - set(ordered_paths) if not is_unverified(available[relative])),
+        key=sort_key,
+    )
     ordered_paths.extend(additions)
 
     rows = []
