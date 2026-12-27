@@ -32,6 +32,26 @@ def is_unverified(path: Path) -> bool:
     return bool(re.search(r"(?im)^\*\*LeetCode status:\*\*\s*(?:Not verified|Not accepted|Pending)\s*$", content))
 
 
+def write_source_mirror(path: Path, title: str, language: str) -> None:
+    fence, extension = {"Java": ("java", "java"), "C++": ("cpp", "cpp")}.get(language, (None, None))
+    if fence is None:
+        raise ValueError(f"Unsupported solution language {language} in {path.relative_to(ROOT)}")
+    content = path.read_text(encoding="utf-8")
+    block_pattern = re.compile(r"```" + fence + r"[ \\t]*\\n([\\s\\S]*?)\\n```", re.MULTILINE)
+    blocks = block_pattern.findall(content)
+    if not blocks:
+        raise ValueError(f"No fenced {fence} solution found in {path.relative_to(ROOT)}")
+    code = blocks[-1].strip()
+    directory = SOLUTIONS / ("java" if language == "Java" else "cpp")
+    source_path = directory / f"{path.stem}.{extension}"
+    if language == "Java":
+        source = f"// LeetCode solution: {title}\\n\\n{code}\\n"
+    else:
+        source = f"// LeetCode solution: {title}\\n#include <bits/stdc++.h>\\nusing namespace std;\\n\\n{code}\\n"
+    directory.mkdir(parents=True, exist_ok=True)
+    if not source_path.exists() or source_path.read_text(encoding="utf-8") != source:
+        source_path.write_text(source, encoding="utf-8")
+
 def sort_key(relative_path: str) -> tuple[int, str]:
     match = re.match(r"solutions/(\d+)-", relative_path)
     return (int(match.group(1)) if match else 10**9, relative_path.lower())
@@ -66,6 +86,11 @@ def main() -> None:
     unknown = [path for path in ordered_paths if path not in available]
     if unknown:
         raise ValueError("README links missing solution notes: " + ", ".join(unknown))
+
+    for relative_path, note_path in available.items():
+        if not is_unverified(note_path):
+            title, _, _, language = read_note(note_path)
+            write_source_mirror(note_path, title, language)
 
     ordered_paths = [relative for relative in ordered_paths if not is_unverified(available[relative])]
     additions = sorted(
