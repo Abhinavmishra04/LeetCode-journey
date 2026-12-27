@@ -1,1 +1,2 @@
 solutions/cpp/*.cpp linguist-detectable=true linguist-language=C++ linguist-documentation=false linguist-vendored=false linguist-generated=false
+scripts/*.py linguist-detectable=false
