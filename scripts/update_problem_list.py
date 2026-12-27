@@ -45,7 +45,7 @@ def write_source_mirror(path: Path, title: str, language: str) -> None:
     directory = SOLUTIONS / ("java" if language == "Java" else "cpp")
     source_path = directory / f"{path.stem}.{extension}"
     if language == "Java":
-        source = f"// LeetCode solution: {title}\\n\\n{code}\\n"
+        source = f"// LeetCode solution: {title}\n\n{code}\n"
     else:
         source = f"// LeetCode solution: {title}\n#include <bits/stdc++.h>\nusing namespace std;\n\n{code}\n"
     directory.mkdir(parents=True, exist_ok=True)
