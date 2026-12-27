@@ -1,0 +1,24 @@
+// LeetCode solution: zigzag-conversion
+// This uses the LeetCode-provided node types where applicable.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    string convert(string s, int numRows) {
+        if (numRows == 1 || numRows >= (int)s.size()) return s;
+        vector<string> rows(numRows);
+        int row = 0, direction = 1;
+
+        for (char ch : s) {
+            rows[row] += ch;
+            if (row == 0) direction = 1;
+            else if (row == numRows - 1) direction = -1;
+            row += direction;
+        }
+
+        string result;
+        for (const string& part : rows) result += part;
+        return result;
+    }
+};
