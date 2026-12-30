@@ -25,7 +25,7 @@ class Solution {
 }
 ```
 
-## Line by line
+## Line by line.
 
 - `class Solution`: LeetCode expects the code inside a class named `Solution`.
 - `public int[] getConcatenation(int[] nums)`: defines the method. It receives the input array and returns an integer array.
