@@ -1,13 +1,25 @@
-# LeetCode DSA Progress
+<div align="center">
 
-A record of my problem-solving practice, concepts learned, and solutions.
+# LeetCode DSA Journey
 
-**Current language:** Java  
-**Learning path:** Building from fundamentals toward advanced problem solving.  
-**New solutions:** Java
+**Abhinav Mishra · Problem Solving in Java & C++**
 
-## Problem List
+A collection of LeetCode solutions, explanations, and lessons learned along the way.
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+[![LeetCode](https://img.shields.io/badge/Practice-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/problemset/)
+
+</div>
+
+## 🎯 Learning Focus
+
+- **Current focus** — Java and consistent DSA practice
+- **Also practicing** — C++ problem solving
+- **Topics** — Arrays, strings, linked lists, trees, and dynamic programming
+- **Approach** — Document each solution, its logic, and complexity
+
+## 📚 Problem List
 | # | Problem | Difficulty | Language | Progress | Solution |
 |---:|---|---|---|---|---|
 | 1 | [2235. Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Java | Completed | [Solution and notes](solutions/02235-add-two-integers.md) |
