@@ -70,4 +70,5 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 58 | [1572. Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Java | Completed | [Solution and notes](solutions/01572-matrix-diagonal-sum.md) |
 | 59 | [498. Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Java | Completed | [Solution and notes](solutions/00498-diagonal-traverse.md) |
 | 60 | [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Java | Completed | [Solution and notes](solutions/00867-transpose-matrix.md) |
+| 61 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Java | Completed | [Solution and notes](solutions/00048-rotate-image.md) |
 
