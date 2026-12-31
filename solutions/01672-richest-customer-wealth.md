@@ -13,21 +13,23 @@ For `[[1, 2, 3], [3, 2, 1]]`, both customers have wealth `6`, so return `6`.
 ```java
 class Solution {
     public int maximumWealth(int[][] accounts) {
-        int richestWealth = 0;
+        int m = accounts.length;
+        int max = 0;
 
-        for (int i = 0; i < accounts.length; i++) {
-            int currentWealth = 0;
+        for (int i = 0; i < m; i++) {
+            int sum = 0;
+            int n = accounts[i].length;
 
-            for (int j = 0; j < accounts[i].length; j++) {
-                currentWealth += accounts[i][j];
+            for (int j = 0; j < n; j++) {
+                sum = sum + accounts[i][j];
             }
 
-            if (currentWealth > richestWealth) {
-                richestWealth = currentWealth;
+            if (sum > max) {
+                max = sum;
             }
         }
 
-        return richestWealth;
+        return max;
     }
 }
 ```
@@ -35,8 +37,8 @@ class Solution {
 ## How it works
 
 - `accounts` is a two-dimensional array: each row represents one customer, and each value in that row is one bank balance.
-- `richestWealth` stores the largest customer total found so far.
-- The outer loop visits each customer. At the start of each row, `currentWealth` is reset to `0`.
+- `max` stores the largest customer total found so far.
+- The outer loop visits each customer. At the start of each row, `sum` is reset to `0`.
 - The inner loop visits that customer's accounts and adds each balance to `currentWealth`.
 - Once a customer's total is calculated, the `if` statement updates `richestWealth` if this total is larger.
 - After every customer has been checked, return the largest total.
