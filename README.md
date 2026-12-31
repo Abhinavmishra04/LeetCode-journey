@@ -68,4 +68,5 @@ A record of my problem-solving practice, concepts learned, and solutions.
 | 56 | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Java | Completed | [Solution and notes](solutions/00053-maximum-subarray.md) |
 | 57 | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | Java | Completed | [Solution and notes](solutions/00918-maximum-sum-circular-subarray.md) |
 | 58 | [1572. Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Java | Completed | [Solution and notes](solutions/01572-matrix-diagonal-sum.md) |
+| 59 | [498. Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Java | Completed | [Solution and notes](solutions/00498-diagonal-traverse.md) |
 
