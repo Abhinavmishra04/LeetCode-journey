@@ -1,2 +1,3 @@
-solutions/cpp/*.cpp linguist-detectable=true linguist-language=C++ linguist-documentation=false linguist-vendored=false linguist-generated=false
+solutions/cpp/*.cpp linguist-detectable=false linguist-language=C++ linguist-documentation=false linguist-vendored=false linguist-generated=false
 solutions/java/*.java linguist-detectable=true linguist-language=Java linguist-documentation=false linguist-vendored=false linguist-generated=false
+
