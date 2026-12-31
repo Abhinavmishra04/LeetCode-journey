@@ -2,20 +2,22 @@
 
 class Solution {
     public int maximumWealth(int[][] accounts) {
-        int richestWealth = 0;
+        int m = accounts.length;
+        int max = 0;
 
-        for (int i = 0; i < accounts.length; i++) {
-            int currentWealth = 0;
+        for (int i = 0; i < m; i++) {
+            int sum = 0;
+            int n = accounts[i].length;
 
-            for (int j = 0; j < accounts[i].length; j++) {
-                currentWealth += accounts[i][j];
+            for (int j = 0; j < n; j++) {
+                sum = sum + accounts[i][j];
             }
 
-            if (currentWealth > richestWealth) {
-                richestWealth = currentWealth;
+            if (sum > max) {
+                max = sum;
             }
         }
 
-        return richestWealth;
+        return max;
     }
 }
